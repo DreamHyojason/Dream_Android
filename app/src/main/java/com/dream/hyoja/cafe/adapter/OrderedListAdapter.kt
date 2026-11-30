@@ -1,76 +1,47 @@
 package com.dream.hyoja.cafe.adapter
 
-import android.util.Log
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import com.dream.hyoja.cafe.model.CafeModel
-import com.dream.hyoja.cafe.util.ApplyOrderList
+import com.dream.hyoja.cafe.model.OrderingDrink
 import com.dream.hyoja.databinding.OrderedListItemBinding
 
-class OrderedListAdapter: RecyclerView.Adapter<OrderedListAdapter.ViewHolder>() {
+class OrderedListAdapter(
+    private val items: List<OrderingDrink>,
+    private val onQuantityChange: (Int, Int) -> Unit,
+    private val onRemove: (Int) -> Unit
+) : RecyclerView.Adapter<OrderedListAdapter.ViewHolder>() {
 
-    override fun onCreateViewHolder(
-        parent: ViewGroup,
-        viewType: Int
-    ): ViewHolder =
-        ViewHolder(OrderedListItemBinding.inflate(LayoutInflater.from(parent.context),parent,false))
+    class ViewHolder(val binding: OrderedListItemBinding) : RecyclerView.ViewHolder(binding.root)
 
-    override fun getItemCount(): Int = CafeModel.drinkSelectedList.size
+    override fun getItemCount(): Int = items.size
 
-    override fun onBindViewHolder(holder: ViewHolder, position: Int) {
-        // 이미지
-        holder.drinkImage.setImageResource(CafeModel.drinkSelectedList[position].drink.drinkImage)
-        // 음료 개수
-        holder.count.text = CafeModel.drinkSelectedList[position].drinkCount.toString()
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ViewHolder {
+        val binding = OrderedListItemBinding.inflate(LayoutInflater.from(parent.context), parent, false)
+        val holder = ViewHolder(binding)
 
-        holder.itemPlus.setOnClickListener{
-            CafeModel.drinkSelectedList[position].drinkCount++
-            holder.setDrinkCount(position)
-            holder.setPrice()
+        fun changeQuantity(delta: Int) {
+            val position = holder.bindingAdapterPosition
+            if (position == RecyclerView.NO_POSITION) return
+            onQuantityChange(position, delta)
+            notifyItemChanged(position)
         }
-        holder.itemMinus.setOnClickListener{
-            if (CafeModel.drinkSelectedList[position].drinkCount > 1) {
-                CafeModel.drinkSelectedList[position].drinkCount--
-                holder.setDrinkCount(position)
-                holder.setPrice()
+
+        binding.itemPlus.setOnClickListener { changeQuantity(1) }
+        binding.itemMinus.setOnClickListener { changeQuantity(-1) }
+        binding.cancelButton.setOnClickListener {
+            val position = holder.bindingAdapterPosition
+            if (position != RecyclerView.NO_POSITION) {
+                onRemove(position)
+                notifyItemRemoved(position)
             }
         }
-
-        holder.cancelButton.setOnClickListener {
-            this.notifyDataSetChanged()
-            holder.deleteItem()
-            Log.d("  ",CafeModel.drinkSelectedList.toString())
-            holder.setPrice()
-        }
+        return holder
     }
-    class ViewHolder(itemView: OrderedListItemBinding):RecyclerView.ViewHolder(itemView.root){
-        val binding = itemView
-        val drinkImage = binding.drinkImage
-        val itemPlus = binding.itemPlus
-        val itemMinus = binding.itemMinus
-        val count = binding.itemNum
-        val cancelButton = binding.cancelButton
 
-        fun deleteItem(){
-            Log.d("selectedPosition = ", position.toString())
-            Log.d("selectedItem = ", CafeModel.drinkSelectedList[position].drink.name)
-            CafeModel.drinkSelectedList.removeAt(position)
-        }
-
-        fun setUi(){
-            drinkImage.setImageResource(CafeModel.drinkSelectedList[position].drink.drinkImage)
-            count.text = CafeModel.drinkSelectedList[position].drinkCount.toString()
-        }
-
-        fun setDrinkCount(position: Int){
-            var orderingDrink = CafeModel.drinkSelectedList[position]
-            orderingDrink.price = (orderingDrink.shot*500 + orderingDrink.drink.price + 500 * orderingDrink.size) * orderingDrink.drinkCount
-            count.text = CafeModel.drinkSelectedList[position].drinkCount.toString()
-        }
-
-        fun setPrice(){
-            ApplyOrderList(CafeModel.currentActivity).drinkPriceSet()
-        }
+    override fun onBindViewHolder(holder: ViewHolder, position: Int) {
+        val item = items[position]
+        holder.binding.drinkImage.setImageResource(item.drink.drinkImage)
+        holder.binding.itemNum.text = item.drinkCount.toString()
     }
 }

@@ -9,6 +9,11 @@ import android.view.animation.AnimationUtils
 import android.widget.PopupWindow
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import androidx.compose.runtime.collectAsState
+import androidx.compose.ui.res.colorResource
+import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.text.font.FontFamily
+import com.dream.hyoja.presentation.cafe.CafeOrderTotal
 import androidx.lifecycle.Observer
 import androidx.lifecycle.ViewModelProvider
 import androidx.recyclerview.widget.LinearLayoutManager
@@ -61,6 +66,23 @@ class CafeHome1Activity : AppCompatActivity(), DrinkAddListner {
 
         //뷰모델 프로바이더 생성
         viewModel = ViewModelProvider(this)[MenuListViewModel::class.java]
+
+        val cartAdapter = OrderedListAdapter(
+            CafeModel.drinkSelectedList,
+            viewModel::changeQuantity,
+            viewModel::removeDrink
+        )
+        binding.drinkSelectedList.layoutManager = LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false)
+        binding.drinkSelectedList.adapter = cartAdapter
+
+        viewModel.refreshOrderTotal()
+        binding.account.setContent {
+            CafeOrderTotal(
+                total = viewModel.orderTotal.collectAsState().value,
+                color = colorResource(R.color.cafe_darkRed),
+                fontFamily = FontFamily(Font(R.font.poppins_bold))
+            )
+        }
 
         //카테고리 뷰페이저
         binding.menuList.adapter = MenuCategoryAdapter(this)
@@ -254,32 +276,9 @@ class CafeHome1Activity : AppCompatActivity(), DrinkAddListner {
     private fun clearSelectedDrinkList(){
         CafeModel.drinkSelectedList.clear()
     }
-    private fun getTotalPrice(): Int{
-        var account: Int = 0
-        for (i in 0 until CafeModel.drinkSelectedList.size){
-            account += CafeModel.drinkSelectedList[i].price
-        }
-        Log.d(Tag,account.toString())
-        return account
-    }
-
-    // 음료주문 선택 완료하면 콜백되는 콜백 함수
     override fun drinkAdded() {
-        var orderedListAdapter = OrderedListAdapter()
-        // 장바구니 리사이클러뷰
-        binding.drinkSelectedList.layoutManager = LinearLayoutManager(this).also { it.orientation = LinearLayoutManager.HORIZONTAL }
-        binding.drinkSelectedList.adapter = orderedListAdapter
-
-        // 총 결제 금액 세팅
-        binding.account.text = getTotalPrice().toString()
-    }
-    override fun drinkPriceSet() {
-        var account = 0
-        for (i in 0 until CafeModel.drinkSelectedList.size){
-            account += CafeModel.drinkSelectedList[i].price
-        }
-        binding.account.text = account.toString()
-        Log.d("drinkPriceSet",account.toString())
+        binding.drinkSelectedList.adapter?.notifyDataSetChanged()
+        viewModel.refreshOrderTotal()
     }
 
     private fun goToPay(context: Context){

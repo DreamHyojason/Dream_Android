@@ -7,8 +7,33 @@ import androidx.lifecycle.ViewModel
 import com.dream.hyoja.cafe.model.CafeModel
 import com.dream.hyoja.cafe.model.DrinkDataInterface
 
+import com.dream.hyoja.cafe.model.refreshPrice
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
+
 class MenuListViewModel: ViewModel() {
     val Tag:String = "MenuListViewModel"
+
+    private val total = MutableStateFlow(0)
+    val orderTotal = total.asStateFlow()
+
+    fun refreshOrderTotal() {
+        total.value = CafeModel.getTotalPrice()
+    }
+
+    fun changeQuantity(position: Int, delta: Int) {
+        val item = CafeModel.drinkSelectedList[position]
+        val quantity = item.drinkCount + delta
+        if (quantity < 1) return
+        item.drinkCount = quantity
+        item.refreshPrice()
+        refreshOrderTotal()
+    }
+
+    fun removeDrink(position: Int) {
+        CafeModel.drinkSelectedList.removeAt(position)
+        refreshOrderTotal()
+    }
 
     private val category = MutableLiveData<String>()
     private val drinkSelected = MutableLiveData<DrinkDataInterface?>()

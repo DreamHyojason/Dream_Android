@@ -4,6 +4,8 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.Fragment
 import com.dream.hyoja.cafe.util.DrinkAddListner
 
+import com.dream.hyoja.domain.cafe.cafeOrderTotal
+
 object CafeModel{
     var pickOrMarket: Boolean = true // 0은 픽업 1은 매장
     var menuCategory: String = "newMenu" // 카테고리 데이터
@@ -17,11 +19,5 @@ object CafeModel{
     lateinit var FragmentStatus: Fragment
 
     var payMethod = false
-    fun getTotalPrice(): Int{
-        var price = 0
-        for (i in 0 until CafeModel.drinkSelectedList.size){
-            price += drinkSelectedList[i].price
-        }
-        return price
-    }
+    fun getTotalPrice(): Int = cafeOrderTotal(drinkSelectedList.map { it.price })
 }

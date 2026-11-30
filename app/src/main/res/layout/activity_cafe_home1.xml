@@ -194,16 +194,9 @@
                                 android:src = "@drawable/mdi_won"
                                 android:layout_width="17dp"
                                 android:layout_height="match_parent"/>
-                            <TextView
-                                android:maxLines="1"
-                                android:fontFamily="@font/poppins_bold"
+                            <androidx.compose.ui.platform.ComposeView
                                 android:id="@+id/account"
-                                android:textColor="@color/cafe_darkRed"
                                 android:layout_gravity="right"
-                                android:gravity="center"
-                                android:textAlignment="center"
-                                android:text="0"
-                                android:textSize="15dp"
                                 android:layout_width="wrap_content"
                                 android:layout_height="match_parent" />
                         </LinearLayout>

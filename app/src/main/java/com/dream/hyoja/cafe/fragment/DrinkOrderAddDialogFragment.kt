@@ -17,6 +17,7 @@ import androidx.fragment.app.DialogFragment
 import androidx.lifecycle.ViewModelProvider
 import com.dream.hyoja.R
 import com.dream.hyoja.cafe.model.CafeModel
+import com.dream.hyoja.cafe.model.refreshPrice
 import com.dream.hyoja.cafe.model.OrderingDrink
 import com.dream.hyoja.cafe.util.ApplyOrderList
 import com.dream.hyoja.cafe.viewmodel.MenuListViewModel
@@ -213,8 +214,7 @@ class DrinkOrderAddDialogFragment: DialogFragment() {
 
     }
     fun applyPay(){
-        var payment: Int = (orderingDrink.shot*500 + orderingDrink.drink.price + 500 * orderingDrink.size) * orderingDrink.drinkCount
-        orderingDrink.price = payment
+        orderingDrink.refreshPrice()
         binding.drinkPrice.text = orderingDrink.price.toString()
     }
 
