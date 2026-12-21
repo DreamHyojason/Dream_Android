@@ -5,6 +5,7 @@ plugins {
 
 android {
     namespace = "com.dream.hyoja.presentation"
+    buildFeatures.viewBinding = true
 }
 
 dependencies {
