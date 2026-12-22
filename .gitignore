@@ -14,3 +14,7 @@
 .cxx
 local.properties
 upload_certificate.pem
+
+# 모든 모듈의 빌드 산출물
+build/
+.kotlin/

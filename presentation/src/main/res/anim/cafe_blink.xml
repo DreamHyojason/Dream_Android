@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 기존의 blink.xml과 동일. 이번 작업에서만 수정함. -->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <alpha
+
+        android:duration="400"
+        android:fromAlpha="0.4"
+        android:interpolator="@android:anim/accelerate_interpolator"
+        android:repeatCount="infinite"
+        android:repeatMode="reverse"
+        android:toAlpha="1.0" />
+
+</set>

@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/cafe_white"
+    tools:context=".cafe.screen.activity.CafeHome1Activity"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+        <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/cafe_darkRed">
+        <ImageView
+            android:id="@+id/cafeHome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:src="@drawable/cafe_hyoja_home" />
+        <TextView
+            android:id="@+id/cafeHomeText"
+            android:text="처음으로"
+            android:gravity="center"
+            android:textSize="20dp"
+            android:textColor="@color/cafe_white"
+            android:paddingLeft="10dp"
+            android:fontFamily="@font/cafe_poppins_bold"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"/>
+
+        <ImageView
+            android:layout_marginLeft="180dp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:src="@drawable/brand" />
+
+    </LinearLayout>
+        <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <FrameLayout
+            android:layout_weight="13"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/menuList"
+                android:layout_marginTop="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginBottom="0dp"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+            <ImageButton
+                android:id="@+id/leftButton"
+                android:background="@null"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:scaleType="centerCrop"
+                android:padding="0dp"
+                android:src="@drawable/left_arrow_white"
+                android:layout_margin="5dp"
+                android:layout_gravity="left|center"
+                android:layout_width="40dp"
+                android:layout_height="40dp"/>
+
+            <ImageButton
+                android:id="@+id/rightButton"
+                android:background="@null"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:scaleType="centerCrop"
+                android:padding="0dp"
+                android:src="@drawable/right_arrow_red"
+                android:layout_margin="5dp"
+                android:layout_gravity="right|center"
+                android:layout_width="40dp"
+                android:layout_height="40dp"/>
+
+        </FrameLayout>
+        <LinearLayout
+            android:layout_weight="3"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <FrameLayout
+                android:layout_weight="1"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <androidx.viewpager2.widget.ViewPager2
+                    android:background="@drawable/border_line"
+                    android:id="@+id/drinkList"
+                    android:layout_marginLeft="15dp"
+                    android:layout_marginRight="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+                <ImageButton
+                    android:id="@+id/drinkListLeftButton"
+                    android:background="@null"
+                    style="@style/Widget.AppCompat.Button.Borderless"
+                    android:scaleType="centerCrop"
+                    android:padding="0dp"
+                    android:src="@drawable/cafe_icon_left_un"
+                    android:layout_margin="5dp"
+                    android:layout_gravity="left|center"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"/>
+
+                <ImageButton
+                    android:id="@+id/drinkListRightButton"
+                    android:background="@null"
+                    style="@style/Widget.AppCompat.Button.Borderless"
+                    android:scaleType="centerCrop"
+                    android:padding="0dp"
+                    android:src="@drawable/cafe_icon_right"
+                    android:layout_margin="5dp"
+                    android:layout_gravity="right|center"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"/>
+            </FrameLayout>
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_weight="3"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_weight="5"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+                    <ImageButton
+                        android:layout_weight="1"
+                        android:id="@+id/selectDrinkLeftButton"
+                        android:background="@null"
+                        style="@style/Widget.AppCompat.Button.Borderless"
+                        android:scaleType="fitCenter"
+                        android:adjustViewBounds="true"
+                        android:src="@drawable/left_arrow_white"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"/>
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:layout_weight="5"
+                        android:id="@+id/drinkSelectedList"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent" />
+
+                    <ImageButton
+                        android:id="@+id/selectDrinkRightButton"
+                        style="@style/Widget.AppCompat.Button.Borderless"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="right|center"
+                        android:layout_weight="1"
+                        android:background="@null"
+                        android:scaleType="fitCenter"
+                        android:adjustViewBounds="true"
+                        android:src="@drawable/right_arrow_red" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_weight="2"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+                        <TextView
+                            android:gravity="center"
+                            android:text="결제금액"
+                            android:autoSizeTextType="uniform"
+                            android:autoSizeMaxTextSize="20dp"
+                            android:autoSizeMinTextSize="14dp"
+                            android:fontFamily="@font/cafe_poppins_bold"
+                            android:textColor="@color/cafe_black"
+                            android:layout_weight="1"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"/>
+                        <LinearLayout
+                            android:gravity="right"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1">
+                            <ImageView
+                                android:layout_gravity = "right"
+                                android:src = "@drawable/mdi_won"
+                                android:layout_width="17dp"
+                                android:layout_height="match_parent"/>
+                            <androidx.compose.ui.platform.ComposeView
+                                android:id="@+id/account"
+                                android:layout_gravity="right"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent" />
+                        </LinearLayout>
+                        <androidx.appcompat.widget.AppCompatButton
+                            android:maxLines="1"
+                            android:id="@+id/allClear"
+                            android:autoSizeTextType="uniform"
+                            android:autoSizeMaxTextSize="15dp"
+                            android:autoSizeMinTextSize="14dp"
+                            android:text="전체취소"
+                            android:fontFamily="@font/cafe_poppins_bold"
+                            android:textColor="@color/cafe_white"
+                            android:layout_weight="1"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+                <LinearLayout
+                    android:background="@drawable/red_back"
+                    android:orientation="vertical"
+                    android:layout_margin="5dp"
+                    android:id="@+id/pay_button"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="125dp"
+                        android:layout_gravity="top"
+                        android:layout_weight="1"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/pay_card" />
+                    <TextView
+                        android:maxLines="1"
+                        android:autoSizeTextType="uniform"
+                        android:autoSizeMaxTextSize="18dp"
+                        android:autoSizeMinTextSize="16dp"
+                        android:textColor="@color/cafe_white"
+                        android:textAlignment="center"
+                        android:text="결제"
+                        android:fontFamily="@font/cafe_poppins_bold"
+                        android:layout_weight="2"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+    </LinearLayout>
+
+</FrameLayout>

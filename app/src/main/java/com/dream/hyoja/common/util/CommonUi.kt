@@ -4,9 +4,9 @@ import android.app.Activity
 import android.content.Context
 import android.content.Intent
 import android.util.Log
-import com.dream.hyoja.cafe.activity.CafeStartExplain
-import com.dream.hyoja.cafe.CafeHome1Activity
-import com.dream.hyoja.cafe.CafeHomeActivity
+import com.dream.hyoja.presentation.cafe.screen.activity.CafeStartExplain
+import com.dream.hyoja.presentation.cafe.screen.activity.CafeHome1Activity
+import com.dream.hyoja.presentation.cafe.screen.activity.CafeHomeActivity
 import com.dream.hyoja.common.AccountCreateActivity
 import com.dream.hyoja.common.LoginActivity
 import com.dream.hyoja.common.MainActivity

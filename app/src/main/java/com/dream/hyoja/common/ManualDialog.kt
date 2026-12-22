@@ -12,10 +12,10 @@ import android.view.ViewGroup
 import android.view.Window
 import androidx.fragment.app.DialogFragment
 import androidx.lifecycle.ViewModelProvider
-import com.dream.hyoja.cafe.model.CafeModel
-import com.dream.hyoja.cafe.util.ApplyOrderList
-import com.dream.hyoja.cafe.viewmodel.MenuListViewModel
-import com.dream.hyoja.databinding.FragmentDrinkOrderAddBinding
+import com.dream.hyoja.presentation.cafe.model.CafeModel
+import com.dream.hyoja.presentation.cafe.util.ApplyOrderList
+import com.dream.hyoja.presentation.cafe.viewmodel.MenuListViewModel
+import com.dream.hyoja.presentation.databinding.FragmentDrinkOrderAddBinding
 import com.dream.hyoja.databinding.ManualBinding
 
 class ManualDialog: DialogFragment() {
