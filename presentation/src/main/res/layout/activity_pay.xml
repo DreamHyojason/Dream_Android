@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cafe_white"
+    tools:context=".cafe.screen.activity.PayActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.4"
+                android:background="@color/cafe_darkRed">
+                <ImageView
+                    android:id="@+id/cafeHome"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="10dp"
+                    android:src="@drawable/cafe_hyoja_home" />
+                <TextView
+                    android:id="@+id/cafeHomeText"
+                    android:text="처음으로"
+                    android:textSize="16dp"
+                    android:textColor="@color/cafe_white"
+                    android:textStyle="bold"
+                    android:layout_marginLeft="10dp"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"/>
+
+                <ImageView
+                    android:layout_marginLeft="180dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/brand" />
+
+            </LinearLayout>
+            <androidx.viewpager2.widget.ViewPager2
+                android:layout_weight="3"
+                android:id="@+id/viewPager"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"/>
+            <LinearLayout
+                android:background="@drawable/dashed_line"
+                android:layout_weight="1.5"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="0dp">
+                <LinearLayout
+                    android:weightSum="10"
+                    android:layout_weight="3"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp">
+                    <LinearLayout
+                        android:gravity="center|right"
+                        android:layout_weight="3"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+                        <TextView
+                            android:gravity="center"
+                            tools:ignore="RtlCompat"
+
+                            android:textAlignment="textEnd"
+                            android:text="주문금액"
+                            android:fontFamily="@font/cafe_poppins_bold"
+                            android:textSize="20dp"
+                            android:textColor="@color/cafe_black"
+                            android:layout_width="150dp"
+                            android:layout_height="40dp" />
+                        <TextView
+                            android:gravity="center"
+                            tools:ignore="RtlCompat"
+
+                            android:fontFamily="@font/cafe_poppins_bold"
+
+                            android:textAlignment="textEnd"
+                            android:text="할인금액"
+                            android:textColor="@color/cafe_black"
+                            android:textSize="20dp"
+                            android:layout_width="150dp"
+                            android:layout_height="40dp"/>
+
+                        <TextView
+                            android:gravity="center"
+                            tools:ignore="RtlCompat"
+
+                            android:fontFamily="@font/cafe_poppins_bold"
+
+                            android:textAlignment="textEnd"
+                            android:text="잔여금액"
+                            android:textColor="@color/cafe_black"
+                            android:textSize="20dp"
+                            android:layout_width="150dp"
+                            android:layout_height="40dp"/>
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:gravity="right|center"
+                        android:layout_weight="4"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+                        <ImageView
+                            android:layout_marginVertical="8dp"
+                            android:scaleType="centerInside"
+                            android:layout_width="25dp"
+                            android:layout_height="25dp"
+                            android:src="@drawable/mdi_won"/>
+                        <ImageView
+                            android:layout_marginVertical="7dp"
+                            android:scaleType="centerInside"
+                            android:layout_width="25dp"
+                            android:layout_height="25dp"
+                            android:src="@drawable/mdi_won"/>
+                        <ImageView
+                            android:layout_marginVertical="8dp"
+                            android:scaleType="centerInside"
+                            android:layout_width="25dp"
+                            android:layout_height="25dp"
+                            android:src="@drawable/mdi_won"/>
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:gravity="center|left"
+                        android:layout_weight="3"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+                        <TextView
+                            android:id="@+id/price"
+                            android:gravity="center"
+                            android:layout_marginLeft="5dp"
+                            android:textAlignment="textStart"
+                            android:text="20000"
+                            android:fontFamily="@font/cafe_poppins_bold"
+                            android:textColor="@color/cafe_black"
+                            android:textSize="20dp"
+                            android:layout_width="150dp"
+                            android:layout_height="40dp"
+                            tools:ignore="RtlCompat" />
+                        <TextView
+                            android:gravity="center"
+                            android:fontFamily="@font/cafe_poppins_bold"
+                            android:layout_marginLeft="5dp"
+                            android:textAlignment="textStart"
+                            android:text="0"
+                            android:textSize="20dp"
+                            android:textColor="@color/cafe_black"
+                            android:layout_width="150dp"
+                            android:layout_height="40dp"
+                            tools:ignore="RtlCompat" />
+                        <TextView
+                            android:id="@+id/remainPrice"
+                            android:gravity="center"
+                            android:fontFamily="@font/cafe_poppins_bold"
+                            android:layout_marginLeft="5dp"
+                            android:textAlignment="textStart"
+                            android:text="20000"
+                            android:textSize="20dp"
+                            android:textColor="@color/cafe_black"
+                            android:layout_width="150dp"
+                            android:layout_height="40dp"
+                            tools:ignore="RtlCompat" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:layout_weight="1"
+                    android:layout_margin="5dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp">
+                    <TextView
+                        android:id="@+id/allCancel"
+                        android:layout_weight="1"
+                        android:textColor="@color/cafe_darkRed"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:textSize="19dp"
+                        android:text="전체취소"
+                        android:layout_marginRight="10dp"
+                        android:fontFamily="@font/cafe_poppins_bold"
+                        android:textAlignment="center"
+                        android:background="@drawable/hot_button_unclicked"
+                        android:layout_gravity="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"/>
+                    <TextView
+                        android:id="@+id/back"
+                        android:layout_weight="1"
+                        android:textColor="@color/cafe_darkRed"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:textSize="19dp"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/cafe_poppins_bold"
+                        android:text="뒤로"
+                        android:layout_marginRight="5dp"
+                        android:textAlignment="center"
+                        android:background="@drawable/hot_button_unclicked"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"/>
+                    <TextView
+                        android:id="@+id/next"
+                        android:layout_weight="1"
+                        android:textColor="@color/cafe_white"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:textSize="19dp"
+                        android:text="다음"
+                        android:layout_marginLeft="5dp"
+                        android:fontFamily="@font/cafe_poppins_bold"
+                        android:layout_gravity="center"
+                        android:textAlignment="center"
+                        android:background="@drawable/hot_button_clicked"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

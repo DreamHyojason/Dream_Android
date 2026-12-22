@@ -25,16 +25,16 @@
             android:name=".fastfoods.Activity.Survey.FastfoodSurveyGenderActivity"
             android:exported="false" />
         <activity
-            android:name=".cafe.activity.CafeStartExplain"
+            android:name="com.dream.hyoja.presentation.cafe.screen.activity.CafeStartExplain"
             android:exported="false" />
         <activity
-            android:name=".cafe.activity.CompletePayActivity"
+            android:name="com.dream.hyoja.presentation.cafe.screen.activity.CompletePayActivity"
             android:exported="false" />
         <activity
-            android:name=".cafe.activity.CardActivity"
+            android:name="com.dream.hyoja.presentation.cafe.screen.activity.CardActivity"
             android:exported="false" />
         <activity
-            android:name=".cafe.activity.PayActivity"
+            android:name="com.dream.hyoja.presentation.cafe.screen.activity.PayActivity"
             android:exported="false"
             android:label="@string/title_activity_pay"
             android:theme="@style/Theme.HyoJa" />
@@ -66,10 +66,10 @@
             android:name=".fastfoods.testguideline.FastFoodPrcHome1Activity"
             android:exported="false" />
         <activity
-            android:name=".cafe.CafeHomeActivity"
+            android:name="com.dream.hyoja.presentation.cafe.screen.activity.CafeHomeActivity"
             android:exported="false" /> <!-- from MainHome to Cafe Main Home -->
         <activity
-            android:name=".cafe.CafeHome1Activity"
+            android:name="com.dream.hyoja.presentation.cafe.screen.activity.CafeHome1Activity"
             android:exported="false" />
         <activity
             android:name=".common.MainActivity"
