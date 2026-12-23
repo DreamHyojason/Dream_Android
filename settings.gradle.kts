@@ -16,4 +16,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "HyoJa"
-include(":app", ":presentation", ":domain", ":cafe-data", ":local")
+include(":app", ":presentation", ":domain", ":cafe-data", ":local",":fastfoods-data")
