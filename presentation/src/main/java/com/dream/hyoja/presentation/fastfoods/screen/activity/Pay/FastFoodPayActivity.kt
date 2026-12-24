@@ -7,6 +7,7 @@ import android.util.Log
 import android.view.animation.AnimationUtils
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.dream.hyoja.cafe.adapter.TotalFoodListAdapter
+import com.dream.hyoja.local.R as LocalR
 import com.dream.hyoja.presentation.R
 import com.dream.hyoja.presentation.common.screen.checkCancelFragment
 import com.dream.hyoja.presentation.common.util.CommonUi
@@ -201,8 +202,8 @@ class FastFoodPayActivity : AppCompatActivity() {
 
     fun resetStep1Buttons(){
         Log.d("reset1",payStep.toString())
-        binding.step1PackageBtn.setBackgroundResource(R.drawable.ready_white)
-        binding.step1ShopBtn.setBackgroundResource(R.drawable.ready_white)
+        binding.step1PackageBtn.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.step1ShopBtn.setBackgroundResource(LocalR.drawable.ready_white)
 
         binding.step1shBtnImage.setImageResource(R.drawable.shop_gray)
         binding.step1PackageBtnImage.setImageResource(R.drawable.bag_gray)
@@ -224,10 +225,10 @@ class FastFoodPayActivity : AppCompatActivity() {
         binding.step3Box.startAnimation(anim)
 
         Log.d("reset2",payStep.toString())
-        binding.step2Accumulate.setBackgroundResource(R.drawable.ready_white)
-        binding.step2NoSelectBtn.setBackgroundResource(R.drawable.ready_white)
-        binding.step2OneBarcodeBtn.setBackgroundResource(R.drawable.ready_white)
-        binding.step2JoinDiscountBtn.setBackgroundResource(R.drawable.ready_white)
+        binding.step2Accumulate.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.step2NoSelectBtn.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.step2OneBarcodeBtn.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.step2JoinDiscountBtn.setBackgroundResource(LocalR.drawable.ready_white)
 
         binding.step2AccumulateText.setTextColor(Color.parseColor("#979797"));
         binding.step2NoSelectBtnText.setTextColor(Color.parseColor("#979797"));
@@ -240,10 +241,10 @@ class FastFoodPayActivity : AppCompatActivity() {
 
 
         Log.d("reset3",payStep.toString())
-        binding.step3CardBtn.setBackgroundResource(R.drawable.ready_white)
-        binding.step3NoSelectBtn.setBackgroundResource(R.drawable.ready_white)
-        binding.step3LPadyBtn.setBackgroundResource(R.drawable.ready_white)
-        binding.step3MobileBarcodeBtn.setBackgroundResource(R.drawable.ready_white)
+        binding.step3CardBtn.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.step3NoSelectBtn.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.step3LPadyBtn.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.step3MobileBarcodeBtn.setBackgroundResource(LocalR.drawable.ready_white)
 
 
         binding.step3CardBtnImage.setImageResource(R.drawable.card_gray)

@@ -8,11 +8,12 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.lifecycle.Observer
 import androidx.lifecycle.ViewModelProvider
+import com.dream.hyoja.local.R as LocalR
 import com.dream.hyoja.presentation.R
 import com.dream.hyoja.presentation.fastfoods.model.FastFoodModel
-import com.dream.hyoja.presentation.fastfoods.model.setMenuDataInterface
-import com.dream.hyoja.presentation.fastfoods.util.FoodDataFactory
-import com.dream.hyoja.presentation.fastfoods.util.SetMenuDataFactory
+import com.dream.hyoja.domain.fastfoods.setMenuDataInterface
+import com.dream.hyoja.local.fastfoods.FoodDataFactory
+import com.dream.hyoja.local.fastfoods.SetMenuDataFactory
 import com.dream.hyoja.presentation.databinding.FragmentSetMenu1Binding
 import com.dream.hyoja.presentation.fastfoods.viewmodel.FoodListViewModel
 import kotlin.jvm.java
@@ -292,15 +293,15 @@ class setMenu1Fragment : Fragment() {
     }
 
     private fun resetButtons(){
-        binding.setMenuDessert1.setBackgroundResource(R.drawable.ready_white)
-        binding.setMenuDeseert2.setBackgroundResource(R.drawable.ready_white)
-        binding.setMenuDeseert3.setBackgroundResource(R.drawable.ready_white)
-        binding.setMenuDessert4.setBackgroundResource(R.drawable.ready_white)
-        binding.setMenuDessert5.setBackgroundResource(R.drawable.ready_white)
-        binding.setMenuDessert6.setBackgroundResource(R.drawable.ready_white)
-        binding.setMenuDessert7.setBackgroundResource(R.drawable.ready_white)
-        binding.setMenuDessert8.setBackgroundResource(R.drawable.ready_white)
-        binding.setMenuDessert9.setBackgroundResource(R.drawable.ready_white)
+        binding.setMenuDessert1.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.setMenuDeseert2.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.setMenuDeseert3.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.setMenuDessert4.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.setMenuDessert5.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.setMenuDessert6.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.setMenuDessert7.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.setMenuDessert8.setBackgroundResource(LocalR.drawable.ready_white)
+        binding.setMenuDessert9.setBackgroundResource(LocalR.drawable.ready_white)
         Log.d(Tag,"resetButtonsCall")
 
     }

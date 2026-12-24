@@ -23,7 +23,7 @@ import com.dream.hyoja.presentation.fastfoods.model.OrderingFood
 import com.dream.hyoja.presentation.fastfoods.screen.fragment.FoodList.SetOrOnlyFragment
 import com.dream.hyoja.presentation.fastfoods.util.ApplyFoodOrderList
 import com.dream.hyoja.presentation.fastfoods.util.FoodAddListner
-import com.dream.hyoja.presentation.fastfoods.util.FoodUtilValue
+import com.dream.hyoja.local.fastfoods.FoodUtilValue
 import com.dream.hyoja.presentation.fastfoods.viewmodel.FoodListViewModel
 
 class FastFoodHome2Activity : AppCompatActivity(), FoodAddListner {

@@ -1,53 +1,9 @@
-package com.dream.hyoja.presentation.fastfoods.util
+package com.dream.hyoja.local.fastfoods
 
 import android.util.Log
-import com.dream.hyoja.presentation.fastfoods.model.NewMenu1
-import com.dream.hyoja.presentation.fastfoods.model.NewMenu2
-import com.dream.hyoja.presentation.fastfoods.model.NewMenu3
-import com.dream.hyoja.presentation.fastfoods.model.NewMenu4
 
-import com.dream.hyoja.presentation.fastfoods.model.Dessert1
-import com.dream.hyoja.presentation.fastfoods.model.Dessert2
-import com.dream.hyoja.presentation.fastfoods.model.Dessert3
-import com.dream.hyoja.presentation.fastfoods.model.Dessert4
-import com.dream.hyoja.presentation.fastfoods.model.Dessert5
-import com.dream.hyoja.presentation.fastfoods.model.Dessert6
-import com.dream.hyoja.presentation.fastfoods.model.Dessert7
-import com.dream.hyoja.presentation.fastfoods.model.Dessert8
-import com.dream.hyoja.presentation.fastfoods.model.Drink1
-import com.dream.hyoja.presentation.fastfoods.model.Drink2
-import com.dream.hyoja.presentation.fastfoods.model.Drink3
-import com.dream.hyoja.presentation.fastfoods.model.Drink4
-import com.dream.hyoja.presentation.fastfoods.model.Drink5
-import com.dream.hyoja.presentation.fastfoods.model.Drink6
-import com.dream.hyoja.presentation.fastfoods.model.FoodDataInterface
-import com.dream.hyoja.presentation.fastfoods.model.Hamburger1
-import com.dream.hyoja.presentation.fastfoods.model.Hamburger2
-import com.dream.hyoja.presentation.fastfoods.model.Hamburger3
-import com.dream.hyoja.presentation.fastfoods.model.Hamburger4
-import com.dream.hyoja.presentation.fastfoods.model.Hamburger5
-import com.dream.hyoja.presentation.fastfoods.model.Hamburger6
-import com.dream.hyoja.presentation.fastfoods.model.Hamburger7
-import com.dream.hyoja.presentation.fastfoods.model.Ready
-import com.dream.hyoja.presentation.fastfoods.model.setDessert1
-import com.dream.hyoja.presentation.fastfoods.model.setDessert2
-import com.dream.hyoja.presentation.fastfoods.model.setDessert3
-import com.dream.hyoja.presentation.fastfoods.model.setDessert4
-import com.dream.hyoja.presentation.fastfoods.model.setDessert5
-import com.dream.hyoja.presentation.fastfoods.model.setDessert6
-import com.dream.hyoja.presentation.fastfoods.model.setDessert7
-import com.dream.hyoja.presentation.fastfoods.model.setDessert8
-import com.dream.hyoja.presentation.fastfoods.model.setDessert9
-import com.dream.hyoja.presentation.fastfoods.model.setDrink1
-import com.dream.hyoja.presentation.fastfoods.model.setDrink2
-import com.dream.hyoja.presentation.fastfoods.model.setDrink3
-import com.dream.hyoja.presentation.fastfoods.model.setDrink4
-import com.dream.hyoja.presentation.fastfoods.model.setDrink5
-import com.dream.hyoja.presentation.fastfoods.model.setDrink6
-import com.dream.hyoja.presentation.fastfoods.model.setDrink7
-import com.dream.hyoja.presentation.fastfoods.model.setDrink8
-import com.dream.hyoja.presentation.fastfoods.model.setDrink9
-import com.dream.hyoja.presentation.fastfoods.model.setMenuDataInterface
+import com.dream.hyoja.domain.fastfoods.FoodDataInterface
+import com.dream.hyoja.domain.fastfoods.setMenuDataInterface
 
 class FoodDataFactory {
     // 모든 음료
@@ -62,7 +18,6 @@ class FoodDataFactory {
     //세트 메뉴 카테고리별 음료
     private var setDessertArrayList: ArrayList<setMenuDataInterface> = ArrayList()
     private var setDrinkArrayList: ArrayList<setMenuDataInterface> = ArrayList()
-
 
     init {
         makeFoodList()

@@ -17,9 +17,9 @@ import com.dream.hyoja.presentation.fastfoods.adapter.SetMenuChoiceMainViewPager
 import com.dream.hyoja.presentation.fastfoods.adapter.SetMenuChoiceCategoryAdapter
 import com.dream.hyoja.presentation.fastfoods.model.FastFoodModel
 import com.dream.hyoja.presentation.fastfoods.model.OrderingFood
-import com.dream.hyoja.presentation.fastfoods.model.setMenuDataInterface
+import com.dream.hyoja.domain.fastfoods.setMenuDataInterface
 import com.dream.hyoja.presentation.fastfoods.util.ApplyFoodOrderList
-import com.dream.hyoja.presentation.fastfoods.util.setMenuFoodUtilValue
+import com.dream.hyoja.local.fastfoods.setMenuFoodUtilValue
 import com.dream.hyoja.presentation.fastfoods.viewmodel.FoodListViewModel
 import kotlin.jvm.java
 

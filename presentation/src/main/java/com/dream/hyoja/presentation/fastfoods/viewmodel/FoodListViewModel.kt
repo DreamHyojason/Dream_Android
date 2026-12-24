@@ -5,9 +5,9 @@ import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import com.dream.hyoja.presentation.fastfoods.model.FastFoodModel
-import com.dream.hyoja.presentation.fastfoods.model.FoodDataInterface
+import com.dream.hyoja.domain.fastfoods.FoodDataInterface
 import com.dream.hyoja.presentation.fastfoods.model.OrderingFood
-import com.dream.hyoja.presentation.fastfoods.model.setMenuDataInterface
+import com.dream.hyoja.domain.fastfoods.setMenuDataInterface
 
 class FoodListViewModel : ViewModel() {
     val Tag: String = "FoodListViewModel"

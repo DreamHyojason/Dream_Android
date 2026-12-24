@@ -1,4 +1,4 @@
-package com.dream.hyoja.presentation.fastfoods.util
+package com.dream.hyoja.local.fastfoods
 
 data class FoodUtilValue (
     val newMenuListSize: Int = 6,

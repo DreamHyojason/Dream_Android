@@ -1,24 +1,8 @@
-package com.dream.hyoja.presentation.fastfoods.model
+package com.dream.hyoja.local.fastfoods
 
-import com.dream.hyoja.presentation.R
-
-interface FoodDataInterface{
-    val category: String
-    val name: String
-    val price: Int
-    val foodImage: Int
-    val setMenu: String
-    val set : Boolean
-}
-
-interface setMenuDataInterface{
-    val category: String
-    val name: String
-    val price: Int
-    val foodImage: Int
-    val setMenu: String
-    val set : Boolean
-}
+import com.dream.hyoja.domain.fastfoods.FoodDataInterface
+import com.dream.hyoja.domain.fastfoods.setMenuDataInterface
+import com.dream.hyoja.local.R
 
 data class Ready(
     override val category: String = "ready",

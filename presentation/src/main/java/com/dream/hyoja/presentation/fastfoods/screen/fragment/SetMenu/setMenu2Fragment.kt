@@ -10,9 +10,9 @@ import androidx.lifecycle.Observer
 import androidx.lifecycle.ViewModelProvider
 import com.dream.hyoja.presentation.databinding.FragmentSetMenu2Binding
 import com.dream.hyoja.presentation.fastfoods.model.FastFoodModel
-import com.dream.hyoja.presentation.fastfoods.model.setMenuDataInterface
-import com.dream.hyoja.presentation.fastfoods.util.FoodDataFactory
-import com.dream.hyoja.presentation.fastfoods.util.SetMenuDataFactory
+import com.dream.hyoja.domain.fastfoods.setMenuDataInterface
+import com.dream.hyoja.local.fastfoods.FoodDataFactory
+import com.dream.hyoja.local.fastfoods.SetMenuDataFactory
 import com.dream.hyoja.presentation.fastfoods.viewmodel.FoodListViewModel
 
 class setMenu2Fragment : Fragment() {

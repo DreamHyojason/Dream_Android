@@ -10,8 +10,8 @@ import androidx.lifecycle.Observer
 import androidx.lifecycle.ViewModelProvider
 import com.dream.hyoja.presentation.databinding.FragmentFoodListNewMenuOneBinding
 import com.dream.hyoja.presentation.fastfoods.model.FastFoodModel
-import com.dream.hyoja.presentation.fastfoods.model.FoodDataInterface
-import com.dream.hyoja.presentation.fastfoods.util.FoodDataFactory
+import com.dream.hyoja.domain.fastfoods.FoodDataInterface
+import com.dream.hyoja.local.fastfoods.FoodDataFactory
 import com.dream.hyoja.presentation.fastfoods.viewmodel.FoodListViewModel
 
 class FoodListMenuOneFrament : Fragment() {

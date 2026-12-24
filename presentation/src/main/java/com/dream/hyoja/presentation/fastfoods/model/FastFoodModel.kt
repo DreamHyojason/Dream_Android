@@ -1,5 +1,7 @@
 package com.dream.hyoja.presentation.fastfoods.model
 
+import com.dream.hyoja.domain.fastfoods.FoodDataInterface
+import com.dream.hyoja.domain.fastfoods.setMenuDataInterface
 import com.dream.hyoja.presentation.fastfoods.util.FoodAddListner
 
 

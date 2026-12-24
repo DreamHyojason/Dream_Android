@@ -1,5 +1,8 @@
 package com.dream.hyoja.presentation.fastfoods.model
 
+import com.dream.hyoja.domain.fastfoods.FoodDataInterface
+import com.dream.hyoja.domain.fastfoods.setMenuDataInterface
+
 data class OrderingFood(
     var setOption:ArrayList<String>,
     var option:ArrayList<String>,

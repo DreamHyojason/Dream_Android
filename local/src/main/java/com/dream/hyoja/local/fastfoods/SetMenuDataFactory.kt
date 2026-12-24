@@ -1,31 +1,12 @@
-package com.dream.hyoja.presentation.fastfoods.util
+package com.dream.hyoja.local.fastfoods
 
-import com.dream.hyoja.presentation.fastfoods.model.setDessert1
-import com.dream.hyoja.presentation.fastfoods.model.setDessert2
-import com.dream.hyoja.presentation.fastfoods.model.setDessert3
-import com.dream.hyoja.presentation.fastfoods.model.setDessert4
-import com.dream.hyoja.presentation.fastfoods.model.setDessert5
-import com.dream.hyoja.presentation.fastfoods.model.setDessert6
-import com.dream.hyoja.presentation.fastfoods.model.setDessert7
-import com.dream.hyoja.presentation.fastfoods.model.setDessert8
-import com.dream.hyoja.presentation.fastfoods.model.setDessert9
-import com.dream.hyoja.presentation.fastfoods.model.setDrink1
-import com.dream.hyoja.presentation.fastfoods.model.setDrink2
-import com.dream.hyoja.presentation.fastfoods.model.setDrink3
-import com.dream.hyoja.presentation.fastfoods.model.setDrink4
-import com.dream.hyoja.presentation.fastfoods.model.setDrink5
-import com.dream.hyoja.presentation.fastfoods.model.setDrink6
-import com.dream.hyoja.presentation.fastfoods.model.setDrink7
-import com.dream.hyoja.presentation.fastfoods.model.setDrink8
-import com.dream.hyoja.presentation.fastfoods.model.setDrink9
-import com.dream.hyoja.presentation.fastfoods.model.setMenuDataInterface
+import com.dream.hyoja.domain.fastfoods.setMenuDataInterface
 
 class SetMenuDataFactory {
     private var setMenuArrayList: ArrayList<setMenuDataInterface> = ArrayList()
     //세트 메뉴 카테고리별 음료
     private var setDessertArrayList: ArrayList<setMenuDataInterface> = ArrayList()
     private var setDrinkArrayList: ArrayList<setMenuDataInterface> = ArrayList()
-
 
     init {
         makeSetMenuFoodList()
