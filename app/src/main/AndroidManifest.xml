@@ -16,13 +16,13 @@
         android:theme="@style/Theme.HyoJa"
         tools:targetApi="31">
         <activity
-            android:name=".fastfoods.Activity.Survey.FastfoodSurveyAgeActivity"
+            android:name=".presentation.fastfoods.screen.activity.Survey.FastfoodSurveyAgeActivity"
             android:exported="false"
             android:label="@string/title_activity_fastfood_survey_age"
             android:theme="@style/Theme.HyoJa" />
 
         <activity
-            android:name=".fastfoods.Activity.Survey.FastfoodSurveyGenderActivity"
+            android:name=".presentation.fastfoods.screen.activity.Survey.FastfoodSurveyGenderActivity"
             android:exported="false" />
         <activity
             android:name="com.dream.hyoja.presentation.cafe.screen.activity.CafeStartExplain"
@@ -39,25 +39,25 @@
             android:label="@string/title_activity_pay"
             android:theme="@style/Theme.HyoJa" />
         <activity
-            android:name=".common.AccountCreateActivity"
+            android:name=".presentation.common.screen.activity.AccountCreateActivity"
             android:exported="false" />
         <activity
-            android:name=".common.LoginActivity"
+            android:name=".presentation.common.screen.activity.LoginActivity"
             android:exported="false" />
         <activity
-            android:name=".fastfoods.Activity.Home.FastFoodHomeActivity"
+            android:name=".presentation.fastfoods.screen.activity.Home.FastFoodHomeActivity"
             android:exported="false" /> <!-- from Home to payment way -->
         <activity
-            android:name=".fastfoods.Activity.Home.FastFoodHome1Activity"
+            android:name=".presentation.fastfoods.screen.activity.Home.FastFoodHome1Activity"
             android:exported="false" />
         <activity
-            android:name=".fastfoods.Activity.Home.FastFoodHome2Activity"
+            android:name=".presentation.fastfoods.screen.activity.Home.FastFoodHome2Activity"
             android:exported="false" />
         <activity
-            android:name=".fastfoods.Activity.Pay.FastFoodPayActivity"
+            android:name=".presentation.fastfoods.screen.activity.Pay.FastFoodPayActivity"
             android:exported="false" />
         <activity
-            android:name=".fastfoods.Activity.Pay.FastFoodPayWait"
+            android:name=".presentation.fastfoods.screen.activity.Pay.FastFoodPayWait"
             android:exported="false" /> <!-- FastFood Prc -->
         <activity
             android:name=".fastfoods.testguideline.FastFoodPrcHomeActivity"
@@ -72,10 +72,10 @@
             android:name="com.dream.hyoja.presentation.cafe.screen.activity.CafeHome1Activity"
             android:exported="false" />
         <activity
-            android:name=".common.MainActivity"
+            android:name=".presentation.common.screen.activity.MainActivity"
             android:exported="false" />
         <activity
-            android:name=".common.SplashActivity"
+            android:name=".presentation.common.screen.activity.SplashActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

@@ -10,6 +10,7 @@ android {
 
 dependencies {
     implementation(project(":domain"))
+    implementation(project(":local"))
     implementation(project(":cafe-data"))
     implementation(platform(libs.compose.bom))
     implementation(libs.compose.ui)
