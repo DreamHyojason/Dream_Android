@@ -1,20 +1,18 @@
+# Android Studio 및 기기별 설정
+.idea/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
 local.properties
-upload_certificate.pem
+.DS_Store
+/captures/
 
-# 모든 모듈의 빌드 산출물
-build/
+# Gradle 및 Android 빌드 산출물
+.gradle/
 .kotlin/
+build/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.apks
+
+upload_certificate.pem
